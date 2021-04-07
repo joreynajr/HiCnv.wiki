@@ -5,4 +5,4 @@
 
 **Run on a new cluster system** [(link)](https://github.com/joreynajr/HiCnv/wiki/Run-on-a-new-cluster-system)
 
-**Run the double minute analysis (in progress)** [(link)](https://github.com/joreynajr/HiCnv/wiki/Run-on-a-new-cluster-system)
+**Run the double minute analysis (in progress)** [(link)](https://github.com/joreynajr/HiCnv/wiki/Run-the-double-minute-analysis-(in-progress))
